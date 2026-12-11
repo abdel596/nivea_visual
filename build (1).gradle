@@ -1,0 +1,13 @@
+plugins {
+    id 'java-library'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+dependencies {
+    api "com.google.code.gson:gson:${project.gson_version}"
+}

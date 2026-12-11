@@ -1,0 +1,23 @@
+plugins {
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+javafx {
+    version = "${project.javafx_version}"
+    modules = ['javafx.controls', 'javafx.graphics', 'javafx.web']
+}
+
+dependencies {
+    implementation project(':common')
+}
+
+application {
+    mainClass = 'com.niveavisual.launcher.NiveaLauncherApp'
+}
